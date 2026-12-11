@@ -585,6 +585,16 @@ a:hover .media img { transform: scale(1.03); }
   line-height: 1;
 }
 .theta-mark--sm { width: 30px; height: 30px; font-size: 1.2rem; }
+.theta-mark--xs { width: 22px; height: 22px; font-size: 0.9rem; background: #fff; color: #000; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.info-card__link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--red);
+  font-weight: 700;
+}
+.info-card__link:hover { text-decoration: underline; }
 
 .theta-hero__title {
   max-width: 16ch;
