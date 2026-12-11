@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.git/
+.nimbalyst/
+data/
+tests/
+docs/
+Guidelines*/
+*.md
+run.py

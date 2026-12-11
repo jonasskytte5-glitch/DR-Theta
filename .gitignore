@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+.nimbalyst/
+
+# Kursusmateriale (ophavsret + mappenavnet slutter med et mellemrum, som git ikke kan håndtere)
+Guidelines*/
