@@ -588,6 +588,39 @@ a:hover .media img { transform: scale(1.03); }
 .theta-mark--xs { width: 22px; height: 22px; font-size: 0.9rem; background: #fff; color: #000; }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn--lg { padding: 16px 28px; font-size: 1.05rem; }
+
+/* "Debatter på Theta" under artiklen */
+.theta-cta { margin-top: 48px; padding-bottom: 80px; }
+.theta-cta__box {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 32px;
+  background: var(--beige);
+  border-top: 3px solid #000;
+}
+.theta-cta__title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.theta-cta__text {
+  max-width: 52ch;
+  margin: 10px 0 22px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+.theta-cta__more { margin-top: 16px; font-size: 0.95rem; }
+.theta-cta__more a { color: var(--red); font-weight: 600; text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .theta-cta__box { flex-direction: column; padding: 24px 20px; }
+  .theta-cta__title { font-size: 1.45rem; }
+  .theta-cta .btn { width: 100%; }
+}
 .info-card__link {
   display: inline-block;
   margin-top: 14px;

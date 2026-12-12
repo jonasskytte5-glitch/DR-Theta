@@ -32,7 +32,7 @@
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn-login" data-auth-btn>LOG IND</button>
+        <button type="button" class="btn-login">LOG IND</button>
         <a class="header-actions__contact" href="index.html#forside">Kontakt DR</a>
         <button type="button" class="icon-btn" aria-label="Søg">
           <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.8 15.8 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
@@ -107,61 +107,21 @@
       </div>
     </article>
 
-    <!-- ========== DEBAT PÅ DR - THETA ========== -->
-    <section id="debat" class="debate container-narrow" aria-labelledby="debate-title">
-      <header class="debate__header">
-        <h2 class="debate__title" id="debate-title">Debat på DR&nbsp;-&nbsp;Theta</h2>
-        <span class="debate__count js-comment-count"></span>
-      </header>
-
-      <aside class="debate__why">
-        <span class="theta-mark theta-mark--sm" aria-hidden="true">Θ</span>
-        <p><strong>Hvorfor Theta?</strong> Når ingen er anonyme, holder vi en god tone. <a href="index.html#theta">Læs om samarbejdet</a></p>
-      </aside>
-
-      <!-- Ikke logget ind -->
-      <div class="login-box" data-when="logged-out">
-        <span class="login-box__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="26" height="26"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-        </span>
-        <div>
-          <p class="login-box__text">Debatten foregår på Theta. Log ind med MitID, så alle debatterer med deres rigtige navn</p>
-          <button type="button" class="btn btn--primary js-login-open">Log ind med MitID via Theta</button>
+    <!-- ========== DEBAT PÅ THETA ========== -->
+    <section id="debat" class="theta-cta container-narrow" aria-labelledby="theta-cta-title">
+      <div class="theta-cta__box">
+        <span class="theta-mark" aria-hidden="true">Θ</span>
+        <div class="theta-cta__content">
+          <h2 class="theta-cta__title" id="theta-cta-title">Debatten foregår på Theta</h2>
+          <p class="theta-cta__text">Log ind med MitID på Theta, så alle debatterer med deres rigtige navn. Når ingen er anonyme, holder vi en god tone.</p>
+          <a class="btn btn--primary btn--lg" href="https://app.theta.dk/login?redirect=%2F" target="_blank" rel="noopener">
+            Debatter på Theta
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="visually-hidden">(åbner Theta i en ny fane)</span>
+          </a>
+          <p class="theta-cta__more"><a href="index.html#theta">Hvorfor Theta? Læs om samarbejdet</a></p>
         </div>
       </div>
-
-      <!-- Logget ind -->
-      <div class="user-card" data-when="logged-in" hidden>
-        <span class="avatar" data-user-avatar aria-hidden="true"></span>
-        <div class="user-card__info">
-          <span class="user-card__label">Du debatterer som</span>
-          <span class="user-card__name" data-user-name></span>
-          <span class="badge-verified">
-            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Verificeret med MitID
-          </span>
-        </div>
-        <button type="button" class="btn btn--ghost btn--sm js-logout">Log ud</button>
-      </div>
-
-      <form class="comment-form js-comment-form is-locked">
-        <label for="comment-input" class="visually-hidden">Skriv en kommentar</label>
-        <div class="comment-form__field">
-          <textarea id="comment-input" maxlength="1000" rows="4" disabled placeholder="Skrivefeltet er låst – log ind med MitID for at debattere"></textarea>
-          <span class="comment-form__lock" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-            Låst
-          </span>
-        </div>
-        <div class="comment-form__footer">
-          <span class="comment-form__counter js-counter">0/1000</span>
-          <button type="submit" class="btn btn--primary" disabled>Send kommentar</button>
-        </div>
-      </form>
-
-      <!-- Udfyldes af script.js med GET /api/articles/{id}/comments -->
-      <p class="status-message js-debate-status" aria-live="polite">Henter debatten …</p>
-      <ol class="comments js-comments" aria-label="Kommentarer"></ol>
     </section>
   </main>
 
@@ -169,32 +129,10 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <span class="logo logo--inverted" aria-hidden="true"><span class="logo__text">DR</span></span>
-      <p>Studieprojekt – en klikbar prototype. Ikke et DR-produkt. Alle historier, navne og billeder er fiktive pladsholdere, og login er simuleret. <a href="/docs">API-dokumentation</a></p>
+      <p>Studieprojekt – en klikbar prototype. Ikke et DR-produkt. Alle historier, navne og billeder er fiktive pladsholdere. <a href="/docs">API-dokumentation</a></p>
     </div>
   </footer>
 
-  <!-- ========== SIMULERET LOGIN (modal) ========== -->
-  <div class="modal" id="login-modal" hidden>
-    <div class="modal__backdrop" data-close-modal></div>
-    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
-      <p class="modal__sim">Simuleret login</p>
-      <button type="button" class="modal__close" data-close-modal aria-label="Luk">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-      </button>
-      <div class="modal__brand"><span class="theta-mark theta-mark--sm" aria-hidden="true">Θ</span> Theta <span class="modal__brand-sub">· log ind med MitID</span></div>
-      <h2 class="modal__title" id="modal-title">Log ind for at debattere</h2>
-      <p class="modal__text" id="modal-desc">Simuleret login til et studieprojekt. Intet sendes ud på nettet – dit navn gemmes kun i den lokale database på din egen computer.</p>
-      <form class="js-login-form" novalidate>
-        <div class="field">
-          <label for="login-username">Brugernavn</label>
-          <input id="login-username" name="username" type="text" autocomplete="off" spellcheck="false" placeholder="fx anne.larsen" aria-describedby="login-hint login-error">
-          <p class="field__hint" id="login-hint">Skriv fornavn.efternavn – så bliver det dit viste navn.</p>
-          <p class="field__error" id="login-error" role="alert" hidden></p>
-        </div>
-        <button type="submit" class="btn btn--dark btn--block">Fortsæt</button>
-      </form>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>

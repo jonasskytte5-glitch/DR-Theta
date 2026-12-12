@@ -12,10 +12,10 @@ Projektet er klar til [Google Cloud Run](https://cloud.google.com/run). `Dockerf
 
 1. Læg projektet på GitHub: opret et **tomt** repository på github.com (fx `dr-theta`), og kør i projektmappen:
 
-   ```powershell
+```powershell
    git remote add origin https://github.com/<dit-brugernavn>/dr-theta.git
    git push -u origin main
-   ```
+```
 
 2. Gå til [console.cloud.google.com](https://console.cloud.google.com), opret et projekt og tilknyt en betalingskonto.
 3. Åbn **Cloud Run** → **Deploy container** → **Service** → **Continuously deploy from a repository (source or function)** → **Set up with Cloud Build**.
